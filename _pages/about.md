@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Academic Associate (Economics), Indian School of Business, Mohali &middot; Ph.D. Scholar, IIM Jammu
+subtitle:Ph.D. Scholar, IIM Jammu
 
 profile:
   align: right
@@ -34,9 +34,7 @@ latest_posts:
   </a>
 </div>
 
-I am an economist with over six years of experience in economic research, policy analysis and academic support. I am currently pursuing a Ph.D. in Economics and Business Environment at the Indian Institute of Management, Jammu.
-
-I am also an Academic Associate (Economics) at the Indian School of Business, Mohali, where I assist faculty in course delivery and provide academic support across a range of subjects including Managerial Economics, Information Economics, Public Finance, The Business of Food, Artificial Intelligence for Business and Society, Economics for Small and Medium Enterprises, Designing Markets, and Market Competition and Antitrust Policies.
+I am an economist with over six years of experience in economic research, policy analysis and academic support. I am currently pursuing Ph.D. in Economics from the Indian Institute of Management, Jammu. I am also working as an Academic Associate (Economics) at the Indian School of Business, Mohali, where I assist faculty in course delivery and provide academic support across a range of subjects focusing on Economics, Finance and Sustainability. 
 
 Previously, I worked as a Research Fellow at Plaksha University, assisting faculty in both teaching and research. I supported courses in Advanced Microeconomics, Econometrics, and Macroeconomic Development, and contributed to research on credit enforcement, resource misallocation, income disparities across Indian states, and the economic implications of the 2020 Labour Code reforms.
 
