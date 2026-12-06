@@ -1,9 +1,20 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Short badges shown to the left of each publication.
+# The name in quotes must match the abbr={...} field in _bibliography/papers.bib.
 
-"PhysRev":
-  url: https://journals.aps.org/
+"AgSys":
+  color: "#1f5f5b"
 
-"Vision":
-  color: "#009f36"
+"IEJ":
+  color: "#1f5f5b"
+
+"IJDI":
+  color: "#1f5f5b"
+
+"JADEE":
+  color: "#1f5f5b"
+
+"AERR":
+  color: "#1f5f5b"
+
+"IFPRI DP":
+  color: "#9a6b1f"

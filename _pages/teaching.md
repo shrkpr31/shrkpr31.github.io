@@ -3,7 +3,7 @@ layout: page
 permalink: /teaching/
 title: teaching
 description: Courses I have assisted faculty with
-nav: true
+nav: false # hidden from the menu; set to true to show it again
 nav_order: 4
 ---
 
