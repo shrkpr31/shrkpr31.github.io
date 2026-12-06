@@ -11,31 +11,17 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "Journal articles and discussion papers, newest first. Edit them in _bibliography/papers.bib.",
+          description: "6 journal articles and 2 discussion papers, listed newest first within each section.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "Research projects I have worked on",
+          description: "Research projects on climate-smart agriculture, rural livelihoods and agricultural policy.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
-          },
-        },{id: "nav-teaching",
-          title: "teaching",
-          description: "Courses I have assisted faculty with",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/teaching/";
-          },
-        },{id: "nav-cv",
-          title: "cv",
-          description: "Click the PDF icon on the right to download my full CV. The details below come from _data/cv.yml.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
           },
         },{id: "post-a-post-with-plotly-js",
         
