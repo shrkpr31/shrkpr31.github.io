@@ -1,3 +1,6 @@
+# This file fills the CV page (/cv/). Each "- title:" block is one card on the page.
+# Keep the indentation (spaces) exactly as it is, or the page will not build.
+
 cv:
 - title: General Information
   type: map
@@ -6,81 +9,109 @@ cv:
       value: Shreya Kapoor
     - name: Email
       value: shr.kpr3108@gmail.com
-    - name: Phone
-      value: +91 9450467196
-    - name: Affliation
-      value: Academic Associate
+    - name: Current position
+      value: Academic Associate (Economics), Indian School of Business, Mohali
+    - name: Doctoral studies
+      value: Ph.D. scholar, Indian Institute of Management, Jammu
     - name: Languages
       value: English, Hindi
 
 - title: Education
   type: time_table
   contents:
-    - title: M.Sc Economics
-      institution: Symbiosis International University
+    - title: Ph.D. (pursuing), Economics and Business Environment
+      institution: Indian Institute of Management, Jammu
+      year: 2030
+      maindescription: Expected completion 2030
+    - title: M.Sc. Economics (Development Studies)
+      institution: Symbiosis School of Economics, Pune
       year: 2017 - 2019
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
+        - "Score: 83.7%"
     - title: B.A. (Economics and Statistics)
-      institution: National P.G. College
-      year: 2017
+      institution: National P.G. College, Lucknow
+      year: 2014 - 2017
       description:
-        - Description 1.
-        - Description 2.
+        - "Score: 77.33%"
+    - title: Class XII (Commerce with Mathematics)
+      institution: City Montessori School, Lucknow
+      year: 2014
+      description:
+        - "Score: 94.17%"
 
 - title: Experience
   type: time_table
   contents:
     - title: Academic Associate (Economics)
       institution: Indian School of Business, Mohali
-      year: July 2025 - present
+      year: 2025 - now
+      maindescription: July 2025 - present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
+        - Assist faculty in delivering postgraduate and executive education courses.
+        - Support the development of assignments, quizzes, examination questions and analytical exercises.
+        - Manage course materials, assessments, grades and student communications through the Learning Management System (LMS).
+        - Collaborate with faculty members, programme managers and academic teams to ensure effective course delivery.
+        - Maintain student performance records and academic reports, and support institutional audits and compliance.
     - title: Plaksha Research Fellow
       institution: Plaksha University, Mohali
-      year: September 2024 - July 2025
+      year: 2024 - 2025
+      maindescription: September 2024 - July 2025
       description:
-        - Description 1.
-        - Description 2.
-
+        - Supported B.Tech courses in finance, econometrics, macro development and advanced microeconomics.
+        - Analysed large-scale NSSO and CMIE datasets using STATA, including data extraction, cleaning, visualisation and econometric analysis.
+        - Used difference-in-differences (DID) and regression discontinuity (RDD) designs to evaluate the policy impacts of the PLI scheme in Indian manufacturing.
     - title: Research Analyst
-      institution: International Food Policy Research Institute, New Delhi
+      institution: International Food Policy Research Institute (IFPRI), New Delhi
       year: 2019 - 2024
+      maindescription: June 2019 - June 2024
+      description:
+        - Analysed large-scale household, agricultural and socioeconomic datasets on technology adoption, agricultural productivity, rural livelihoods and policy outcomes.
+        - Designed survey questionnaires, coordinated field surveys, and supported data quality assurance and validation.
+        - Applied multivariate regression, propensity score matching and endogenous switching regression to assess technology adoption and development outcomes.
+        - Conducted field visits, interacted with farmers and local stakeholders, and supervised survey activities.
+        - Presented research findings at academic conferences, workshops and stakeholder meetings.
+        - Contributed to peer-reviewed journal articles, IFPRI discussion papers, technical reports and policy briefs.
 
-- title: Honors and Awards
+- title: Skills
+  type: map
+  contents:
+    - name: Statistical software
+      value: STATA, R, SPSS
+    - name: Data analysis and econometrics
+      value: Primary and secondary data analysis, data cleaning, data visualisation, econometric modelling, hypothesis testing
+    - name: Causal inference and impact evaluation
+      value: Instrumental variable regression, propensity score matching, difference-in-differences, regression discontinuity, dose-response analysis, policy evaluation
+    - name: Research skills
+      value: Literature review, survey design, economic research, market research, research report writing
+    - name: Data collection
+      value: SurveyCTO, NSSO and CMIE datasets
+    - name: Academic and teaching support
+      value: Course coordination, learning management systems, tutorials, grading, student mentoring
+    - name: Communication
+      value: Policy briefs, journal publications, conference presentations, workshop facilitation, training programmes
+    - name: Tools
+      value: Microsoft Office, Google Workspace, LaTeX
+
+- title: Certifications
   type: time_table
   contents:
-    - year: 1921
+    - year: 2025
       items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
+        - Macroeconomics - Foundations and Perspectives, Indian School of Business
+        - Tech at the Edge - Transforming Business, Indian School of Business
+        - Microeconomic Foundations for Business, Indian School of Business
+        - Statistics for Business Decisions, Indian School of Business
+    - year: 2024
       items:
-        - Max Planck Medal
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
+        - Project Management Essentials, Howard University
+        - Qualitative Data Analysis Using NVIVO, Population Council Institute
+    - year: 2020
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - Business Analytics for Decision Making, University of Colorado Boulder
+        - Data Science Math Skills, Duke University
+        - Introduction to Data Analysis Using Excel, Rice University
+        - Measuring Causal Effects in Social Sciences, University of Copenhagen
+        - Excel Skills for Business - Intermediate I, Macquarie University
+    - year: 2018
       items:
-        - Description 1.
-        - Description 2.
-
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+        - R Programming, Business Analytics / Predictive Modelling using R, Dexlab Analytics

@@ -2,64 +2,58 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
-nav: false
+description: Research projects I have worked on
+nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+<!-- To add a project: copy one block (from ### down to the line before the next ###), paste it, and change the text. -->
 
-{% else %}
+### Consortium for Scaling-Up Climate-Smart Agriculture in South Asia
 
-<!-- Display projects without categories -->
+_Focus: Climate-smart agriculture, policy and capacity building_
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+- Promoting sustainable and resilient agricultural intensification through enhanced policy, institutional and technical capacity in South Asia.
+- Scaling viable climate-smart agricultural interventions through national policies and programmes.
+- Facilitating knowledge sharing, policy dialogue and research cooperation among SAARC countries.
+- Targeting 7,500 smallholders, alongside researchers, extension workers and policymakers.
 
-  <!-- Generate cards for each project -->
+---
 
-{% if page.horizontal %}
+### Has Bhoochetana Rejuvenated Agriculture in Karnataka?
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+_Focus: Agricultural impact assessment and rural livelihoods_
+
+- Assessing the potential of rainfed agriculture to improve rural livelihoods and food and nutrition security while protecting the environment.
+- Examining soil testing, soil health analysis, micronutrient management, training and awareness generation.
+- Evaluating sustainable resource management, dryland productivity, and farmers' vulnerability to climate change and market conditions.
+- Exploring capacity building for agricultural development agencies and researchers to support science-led development.
+
+---
+
+### Climate-Smart Investment Planning for Punjab and Rajasthan
+
+_Focus: Agricultural investment planning and economic modelling_
+
+- Developing climate-smart agricultural investment plans for Punjab and Rajasthan.
+- Using IFPRI's IMPACT and Sub-National Agricultural Planning (SNAP) models to inform state-level planning.
+
+---
+
+### Rural Non-Farm Employment and Poverty Alleviation
+
+_Focus: Rural non-farm employment and impact on income levels_
+
+- Analysed the impact of rural non-farm employment on poverty alleviation in Uttar Pradesh, India, using NSSO survey data.
+- Applied two-stage least squares instrumental variable regression, propensity score matching and dose-response analysis.
+- Examined trends, patterns and implications of rural non-farm employment.
+
+---
+
+### Impact of Warehousing on Agricultural Productivity
+
+_Focus: Agricultural productivity and institutional analysis_
+
+- Collected and compiled secondary data to examine the impact of warehousing on agricultural productivity.
+- Assisted in preparing background reports to support the research project.
+- Studied institutional features relevant to implementing government reforms.

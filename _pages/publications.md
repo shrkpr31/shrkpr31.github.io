@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description:
+description: Journal articles and discussion papers, newest first. Edit them in _bibliography/papers.bib.
 nav: true
 nav_order: 2
 ---

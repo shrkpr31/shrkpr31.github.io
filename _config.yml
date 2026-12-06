@@ -9,12 +9,20 @@ last_name: Kapoor
 contact_note: >
   You can reach out to me on my email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Shreya Kapoor is an economist and Ph.D. scholar at IIM Jammu working on development economics, livelihoods, welfare and public policy.
+# Contact details shown in the footer of every page. Edit the email, LinkedIn and Scholar links here.
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+  <br>
+  <i class="fa-solid fa-envelope"></i> <a href="mailto:shr.kpr3108@gmail.com">shr.kpr3108@gmail.com</a>
+  &nbsp;|&nbsp;
+  <i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/shreyakapoor31" target="_blank">LinkedIn</a>
+  &nbsp;|&nbsp;
+  <i class="ai ai-google-scholar"></i> <a href="https://scholar.google.com/citations?user=JR7jf4MAAAAJ" target="_blank">Google Scholar</a>
+  &nbsp;|&nbsp;
+  <i class="fa-solid fa-location-dot"></i> Mohali, Punjab, India
+  <br>
+  <small>Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with the <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.</small>
+keywords: Shreya Kapoor, economist, development economics, agricultural economics, IIM Jammu, IFPRI # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -47,7 +55,7 @@ repo_trophies:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false # false = footer with contact details sits at the bottom of each page
 search_enabled: false
 socials_in_search: true
 posts_in_search: true
@@ -264,8 +272,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Kapoor]
+  first_name: [Shreya, S.]
 
   style: apa
   locale: en
