@@ -11,17 +11,31 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "",
+          description: "Journal articles and discussion papers, newest first. Edit them in _bibliography/papers.bib.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-projects",
+          title: "projects",
+          description: "Research projects I have worked on",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
         },{id: "nav-teaching",
           title: "teaching",
-          description: "courses assisted with faculties",
+          description: "Courses I have assisted faculty with",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
+          },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "Click the PDF icon on the right to download my full CV. The details below come from _data/cv.yml.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
           },
         },{id: "post-a-post-with-plotly-js",
         
@@ -391,16 +405,14 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+            },},{id: "news-joined-plaksha-university-mohali-as-a-plaksha-research-fellow",
+          title: 'Joined Plaksha University, Mohali as a Plaksha Research Fellow.',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "News",},{id: "news-joined-the-indian-school-of-business-mohali-as-an-academic-associate-economics",
+          title: 'Joined the Indian School of Business, Mohali as an Academic Associate (Economics).',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          section: "News",},{id: "news-new-paper-with-anjani-kumar-on-laser-land-levelling-and-farm-productivity-in-india-published-in-agricultural-systems",
+          title: 'New paper with Anjani Kumar on laser land levelling and farm productivity in...',
           description: "",
           section: "News",},{id: "projects-has-bhoo-chetna-rejuvenated-agriculture-in-karnataka-an-impact-assessment",
           title: 'Has Bhoo-chetna rejuvenated agriculture in Karnataka? An impact assessment',
@@ -466,7 +478,7 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=https://scholar.google.com/citations?user=JR7jf4MAAAAJ&hl=en", "_blank");
+          window.open("https://scholar.google.com/citations?user=JR7jf4MAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
