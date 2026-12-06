@@ -1,0 +1,132 @@
+{
+  "basics": {
+    "name": "Shreya Kapoor",
+    "label": "Academic Associate (Economics) and Ph.D. Scholar",
+    "email": "shr.kpr3108@gmail.com",
+    "url": "https://shrkpr31.github.io/",
+    "summary": "Economist with over six years of experience in economic research, policy analysis and academic support. Ph.D. scholar at IIM Jammu and Academic Associate at the Indian School of Business, working on development economics, livelihoods, welfare and public policy."
+  },
+  "work": [
+    {
+      "name": "Indian School of Business, Mohali",
+      "position": "Academic Associate (Economics)",
+      "url": "https://www.isb.edu",
+      "startDate": "2025-07",
+      "summary": "Assisting faculty in delivering postgraduate and executive education courses.",
+      "highlights": [
+        "Support the development of assignments, quizzes, examination questions and analytical exercises.",
+        "Manage course materials, assessments, grades and student communications through the Learning Management System (LMS).",
+        "Collaborate with faculty members, programme managers and academic teams to ensure effective course delivery.",
+        "Maintain student performance records and academic reports, and support institutional audits and compliance."
+      ]
+    },
+    {
+      "name": "Plaksha University, Mohali",
+      "position": "Plaksha Research Fellow",
+      "url": "https://plaksha.edu.in",
+      "startDate": "2024-09",
+      "endDate": "2025-07",
+      "summary": "Supported teaching and research in economics.",
+      "highlights": [
+        "Supported B.Tech courses in finance, econometrics, macro development and advanced microeconomics.",
+        "Analysed large-scale NSSO and CMIE datasets using STATA, including data extraction, cleaning, visualisation and econometric analysis.",
+        "Used difference-in-differences (DID) and regression discontinuity (RDD) designs to evaluate the policy impacts of the PLI scheme in Indian manufacturing."
+      ]
+    },
+    {
+      "name": "International Food Policy Research Institute (IFPRI), New Delhi",
+      "position": "Research Analyst",
+      "url": "https://www.ifpri.org",
+      "startDate": "2019-06",
+      "endDate": "2024-06",
+      "summary": "Research on technology adoption, agricultural productivity, rural livelihoods and policy outcomes.",
+      "highlights": [
+        "Analysed large-scale household, agricultural and socioeconomic datasets using STATA.",
+        "Designed survey questionnaires, coordinated field surveys, and supported data quality assurance and validation.",
+        "Applied multivariate regression, propensity score matching and endogenous switching regression to assess causal impacts.",
+        "Conducted field visits, interacted with farmers and local stakeholders, and supervised survey activities.",
+        "Presented findings at academic conferences, workshops and stakeholder meetings.",
+        "Contributed to peer-reviewed journal articles, IFPRI discussion papers, technical reports and policy briefs."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Indian Institute of Management, Jammu",
+      "url": "https://www.iimj.ac.in",
+      "studyType": "Ph.D. (pursuing)",
+      "area": "Economics and Business Environment",
+      "startDate": "Ongoing",
+      "endDate": "2030 (expected)",
+      "courses": []
+    },
+    {
+      "institution": "Symbiosis School of Economics, Pune",
+      "url": "",
+      "studyType": "M.Sc. Economics",
+      "area": "Development Studies",
+      "startDate": "2017",
+      "endDate": "2019",
+      "courses": ["Score: 83.7%"]
+    },
+    {
+      "institution": "National P.G. College, Lucknow",
+      "url": "",
+      "studyType": "B.A.",
+      "area": "Economics and Statistics",
+      "startDate": "2014",
+      "endDate": "2017",
+      "courses": ["Score: 77.33%"]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Statistical Software",
+      "keywords": ["STATA", "R", "SPSS"]
+    },
+    {
+      "name": "Causal Inference and Impact Evaluation",
+      "keywords": ["Instrumental variable regression", "Propensity score matching", "Difference-in-differences", "Regression discontinuity", "Dose-response analysis"]
+    },
+    {
+      "name": "Data Analysis and Econometrics",
+      "keywords": ["Data cleaning", "Data visualisation", "Econometric modelling", "Hypothesis testing"]
+    },
+    {
+      "name": "Data Collection",
+      "keywords": ["Survey design", "SurveyCTO", "NSSO datasets", "CMIE datasets"]
+    },
+    {
+      "name": "Research and Communication",
+      "keywords": ["Journal publications", "Policy briefs", "Conference presentations", "Workshop facilitation"]
+    },
+    {
+      "name": "Academic and Teaching Support",
+      "keywords": ["Course coordination", "Learning management systems", "Tutorials and grading", "Student mentoring"]
+    }
+  ],
+  "certificates": [
+    { "name": "Macroeconomics: Foundations and Perspectives", "issuer": "Indian School of Business", "date": "2025" },
+    { "name": "Tech at the Edge: Transforming Business", "issuer": "Indian School of Business", "date": "2025" },
+    { "name": "Microeconomic Foundations for Business", "issuer": "Indian School of Business", "date": "2025" },
+    { "name": "Statistics for Business Decisions", "issuer": "Indian School of Business", "date": "2025" },
+    { "name": "Project Management Essentials", "issuer": "Howard University", "date": "2024" },
+    { "name": "Qualitative Data Analysis Using NVIVO", "issuer": "Population Council Institute", "date": "2024" },
+    { "name": "Business Analytics for Decision Making", "issuer": "University of Colorado Boulder", "date": "2020" },
+    { "name": "Data Science Math Skills", "issuer": "Duke University", "date": "2020" },
+    { "name": "Introduction to Data Analysis Using Excel", "issuer": "Rice University", "date": "2020" },
+    { "name": "Measuring Causal Effects in Social Sciences", "issuer": "University of Copenhagen", "date": "2020" },
+    { "name": "Excel Skills for Business: Intermediate I", "issuer": "Macquarie University", "date": "2020" },
+    { "name": "R Programming, Business Analytics / Predictive Modelling using R", "issuer": "Dexlab Analytics", "date": "2018" }
+  ],
+  "languages": [
+    { "language": "English", "fluency": "Fluent" },
+    { "language": "Hindi", "fluency": "Fluent" }
+  ],
+  "interests": [
+    {
+      "name": "Research",
+      "keywords": ["Development economics", "Applied econometrics", "Agriculture", "Rural livelihoods", "Public policy"]
+    }
+  ]
+}
